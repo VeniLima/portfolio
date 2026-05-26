@@ -1,0 +1,119 @@
+:root {
+  --win-bg: #c0c0c0;
+  --win-dark: #808080;
+  --win-darker: #000000;
+  --win-light: #dfdfdf;
+  --win-lighter: #ffffff;
+  --win-blue: #000080;
+  --desktop-bg: #008080;
+  --text-color: #000000;
+  
+  --font-retro: 'Pixelify Sans', 'VT323', monospace, sans-serif;
+}
+
+:root.dark-mode {
+  --win-bg: #333333;
+  --win-dark: #1a1a1a;
+  --win-darker: #000000;
+  --win-light: #555555;
+  --win-lighter: #777777;
+  --win-blue: #000040;
+  --desktop-bg: #002222;
+  --text-color: #e0e0e0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--desktop-bg);
+  color: var(--text-color);
+  font-family: var(--font-retro);
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Classic Windows 95 Box Shadow / Borders */
+.win95-border-outset {
+  background: var(--win-bg);
+  border-top: 2px solid var(--win-lighter);
+  border-left: 2px solid var(--win-lighter);
+  border-right: 2px solid var(--win-darker);
+  border-bottom: 2px solid var(--win-darker);
+  box-shadow: 
+    inset -1px -1px 0 var(--win-dark),
+    inset 1px 1px 0 var(--win-light);
+}
+
+.win95-border-inset {
+  background: var(--win-lighter);
+  border-top: 2px solid var(--win-darker);
+  border-left: 2px solid var(--win-darker);
+  border-right: 2px solid var(--win-lighter);
+  border-bottom: 2px solid var(--win-lighter);
+  box-shadow: 
+    inset -1px -1px 0 var(--win-light),
+    inset 1px 1px 0 var(--win-dark);
+}
+
+.win95-button {
+  background: var(--win-bg);
+  font-family: var(--font-retro);
+  font-size: 16px;
+  padding: 4px 10px;
+  cursor: pointer;
+  outline: none;
+  border-top: 2px solid var(--win-lighter);
+  border-left: 2px solid var(--win-lighter);
+  border-right: 2px solid var(--win-darker);
+  border-bottom: 2px solid var(--win-darker);
+  box-shadow: 
+    inset -1px -1px 0 var(--win-dark),
+    inset 1px 1px 0 var(--win-light);
+}
+
+.win95-button:active, .win95-button.active {
+  border-top: 2px solid var(--win-darker);
+  border-left: 2px solid var(--win-darker);
+  border-right: 2px solid var(--win-lighter);
+  border-bottom: 2px solid var(--win-lighter);
+  box-shadow: 
+    inset -1px -1px 0 var(--win-light),
+    inset 1px 1px 0 var(--win-dark);
+  padding: 5px 9px 3px 11px; /* shift text when pressed */
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+  background: var(--win-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--win-bg);
+  border-top: 2px solid var(--win-lighter);
+  border-left: 2px solid var(--win-lighter);
+  border-right: 2px solid var(--win-darker);
+  border-bottom: 2px solid var(--win-darker);
+}
+
+::-webkit-scrollbar-button {
+  display: block;
+  width: 16px;
+  height: 16px;
+  background: var(--win-bg);
+  border-top: 2px solid var(--win-lighter);
+  border-left: 2px solid var(--win-lighter);
+  border-right: 2px solid var(--win-darker);
+  border-bottom: 2px solid var(--win-darker);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}

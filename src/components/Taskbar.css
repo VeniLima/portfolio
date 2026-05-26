@@ -1,0 +1,48 @@
+.taskbar {
+  display: flex;
+  height: 40px;
+  background-color: var(--win-bg);
+  padding: 4px;
+  align-items: center;
+  z-index: 1000;
+  gap: 4px;
+}
+
+.start-button {
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+}
+
+.start-icon {
+  font-size: 1.2em;
+  color: var(--win-blue);
+}
+
+.taskbar-windows {
+  flex: 1;
+  display: flex;
+  gap: 4px;
+  height: 100%;
+  overflow-x: auto;
+}
+
+.taskbar-window-btn {
+  height: 100%;
+  min-width: 100px;
+  max-width: 150px;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.taskbar-clock {
+  height: 100%;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}

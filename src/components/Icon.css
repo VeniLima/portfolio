@@ -1,0 +1,32 @@
+.desktop-icon {
+  width: 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.desktop-icon:hover, .desktop-icon:active {
+  background-color: rgba(0, 0, 128, 0.5); /* translucent win-blue */
+}
+
+.icon-graphic {
+  font-size: 40px;
+  margin-bottom: 4px;
+}
+
+.icon-label {
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  text-shadow: 1px 1px 0 #000;
+  word-break: break-word;
+}
+
+.desktop-icon:active .icon-label, .desktop-icon:hover .icon-label {
+  background-color: var(--win-blue);
+  color: white;
+  text-shadow: none;
+}

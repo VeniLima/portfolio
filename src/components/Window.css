@@ -1,0 +1,50 @@
+.window {
+  position: absolute;
+  background-color: var(--win-bg);
+  padding: 3px;
+  display: flex;
+  flex-direction: column;
+  min-width: 250px;
+  min-height: 150px;
+  max-width: 90vw;
+  max-height: 80vh;
+}
+
+.title-bar {
+  background: var(--win-blue);
+  background: linear-gradient(90deg, #000080, #1084d0);
+  padding: 3px 2px 3px 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: default;
+}
+
+.title-bar-text {
+  font-weight: bold;
+  color: white;
+  letter-spacing: 0;
+  margin-right: 24px;
+}
+
+.window-controls {
+  display: flex;
+}
+
+.win-close-btn {
+  font-weight: bold;
+  padding: 0px 4px 1px 4px;
+  min-width: 20px;
+  min-height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.window-body {
+  padding: 12px;
+  flex: 1;
+  overflow: auto;
+  font-family: var(--font-retro);
+  background-color: var(--win-bg);
+}
