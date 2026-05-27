@@ -1,9 +1,0 @@
-{
-  "profile": "openai",
-  "env": {
-    "OPENAI_BASE_URL": "https://integrate.api.nvidia.com/v1",
-    "OPENAI_MODEL": "deepseek-ai/deepseek-v4-pro",
-    "OPENAI_API_KEY": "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"
-  },
-  "createdAt": "2026-05-07T21:52:40.070Z"
-}
