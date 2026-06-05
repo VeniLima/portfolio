@@ -22,3 +22,21 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment / Secrets — NEVER commit these!
+.env
+.env.*
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OpenClaude / AI tool configs (may contain API keys)
+.openclaude-profile.json
+.openclaude*
+
+# OS-specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
